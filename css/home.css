@@ -1,17 +1,19 @@
-@import url("https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap");
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
 :root {
-  --primary-blue: #4223d6;
-  --bg-dark: #111113;
-  --bg-light: #f0f0f3;
-  --neutral-gray: #c8c9ce;
-  --text-dark: #2a2a2e;
+  --bl: rgb(67, 133, 190);
+  --bg: rgb(16, 15, 15);
+  --bg-2: rgb(28, 27, 26);
+  --ui: rgb(40, 39, 38);
+  --ui-2: rgb(52, 51, 49);
+  --tx: rgb(206, 205, 195);
+  --tx-2: rgb(135, 133, 128);
 }
 * {
   font-family:
-    "Inter",
+    'Inter',
     -apple-system,
     BlinkMacSystemFont,
-    "Segoe UI",
+    'Segoe UI',
     Roboto,
     sans-serif;
 }
@@ -19,16 +21,14 @@ body {
   margin: 0;
   height: 100vh;
   display: flex;
-  background-color: var(--bg-dark);
+  background-color: var(--bg);
   .barra-lateral {
-    color: var(--neutral-gray);
-    background-color: var(--bg-dark);
+    background-color: var(--bg-2);
     min-width: 250px;
     display: flex;
     flex-direction: column;
-    border-right: 3px var(--text-dark) solid;
     .logo {
-      color: #4223d6;
+      color: var(--bl);
       height: 20%;
       display: flex;
       justify-content: center;
@@ -47,24 +47,28 @@ body {
       display: flex;
       align-items: center;
       justify-content: left;
-      background-color: var(--bg-dark);
-      color: var(--bg-light);
-      font-weight: 800;
+      background-color: var(--bg-2);
+      color: var(--tx);
+      font-weight: 600;
       border: none;
       width: 90%;
-      height: 50px;
+      height: 10px;
       padding: 35px 10px;
       border-radius: 10px;
       p {
-        font-size: 1.5rem;
+        font-size: 1.7rem;
         margin-left: 20px;
+      }
+      img {
+        height: 30px;
+        margin: 0;
       }
     }
     .nav-item:hover {
-      background-color: rgba(255, 255, 255, 0.05);
+      background-color: var(--ui);
     }
     .sair {
-      height: 15%;
+      height: 20%;
       display: flex;
       align-items: center;
       justify-content: center;
@@ -81,7 +85,7 @@ body {
       }
     }
     .nav-item.active {
-      background-color: rgba(255, 255, 255, 0.101);
+      background-color: var(--ui-2);
     }
   }
   .principal {
@@ -90,14 +94,11 @@ body {
     align-items: center;
     width: 100%;
     height: 100%;
-    background-color: var(--bg-dark);
-    color: var(--bg-light);
-
+    color: var(--tx);
     h1 {
-      color: var(--bg-light);
       width: 90%;
       font-size: 2.5rem;
-      border-bottom: 2px solid var(--text-dark);
+      border-bottom: 2px solid var(--ui);
     }
   }
   .principal.active {
@@ -116,14 +117,13 @@ body {
       align-items: center;
       width: 100%;
       .bem-vindo-home {
+        background-color: var(--bg-2);
         display: flex;
         flex-direction: column;
         align-items: center;
         width: 75%;
         height: 40%;
-        color: var(--bg-dark);
         font-size: 1.5rem;
-        background-color: var(--bg-light);
         border-radius: 15px;
         img {
           width: 100%;
@@ -149,7 +149,6 @@ body {
           font-size: 1.5rem;
           width: 100%;
           font-weight: 600;
-          color: var(--bg-light);
           margin-bottom: 20px;
           margin-top: 40px;
         }
@@ -162,9 +161,8 @@ body {
         gap: 3%;
         .infos-banner-home {
           font-weight: bolder;
-          color: var(--bg-dark);
           font-size: 1.7rem;
-          background-color: var(--bg-light);
+          background-color: var(--ui);
           width: 40%;
           text-align: center;
           height: 80%;
@@ -178,7 +176,7 @@ body {
           span {
             font-weight: 600;
             font-size: 1.3rem;
-            color: var(--text-dark);
+            color: var(--tx-2);
           }
         }
       }
@@ -193,12 +191,11 @@ body {
           font-size: 1.5rem;
           width: 100%;
           font-weight: 600;
-          color: var(--bg-light);
           margin-bottom: 20px;
           margin-top: 40px;
         }
         .noticias-banner-home {
-          background-color: #1e1e21;
+          background-color: var(--ui);
           display: flex;
           align-items: center;
           justify-content: center;
@@ -218,7 +215,6 @@ body {
               flex-direction: column;
               width: 5%;
               p {
-                color: #f0f0f3c5;
                 width: 70%;
                 text-align: left;
                 font-size: 0.8rem;
@@ -241,14 +237,13 @@ body {
               flex-direction: column;
               margin: 10px;
               padding: 10px;
-              border-left: 3px #44444b solid;
+              border-left: 2px var(--tx) solid;
               p {
                 font-size: 1.1rem;
                 margin-top: 0;
                 margin-bottom: 0;
               }
               span {
-                color: #f0f0f3c5;
                 font-size: 1rem;
               }
             }
@@ -264,7 +259,7 @@ body {
       flex-direction: row;
       justify-content: center;
       align-items: center;
-      gap: 10px;
+      gap: 20px;
       .container-esquerda-curso {
         height: 100%;
         width: 60%;
@@ -274,7 +269,6 @@ body {
             font-size: 1.5rem;
             width: 100%;
             font-weight: 600;
-            color: var(--bg-light);
             margin-bottom: 20px;
           }
           .atividades-curso {
@@ -289,8 +283,8 @@ body {
               width: 100%;
               height: 100%;
               text-align: center;
-              background-color: var(--bg-light);
-              color: var(--bg-dark);
+              background-color: var(--ui);
+              color: var(--tx);
               display: flex;
               align-items: center;
               justify-content: center;
@@ -307,6 +301,7 @@ body {
                 margin-bottom: 0;
               }
               p {
+                color: var(--tx-2);
                 margin-left: 5px;
                 margin-right: 5px;
                 font-weight: 600;
@@ -321,33 +316,28 @@ body {
             font-size: 1.5rem;
             width: 100%;
             font-weight: 600;
-            color: var(--bg-light);
             margin-bottom: 20px;
             margin-top: 40px;
           }
           table {
             font-size: 1rem;
-            border-radius: 10px;
             height: 100%;
-            background-color: var(--bg-light);
-            color: var(--bg-dark);
+            background-color: var(--ui-2);
+            color: var(--tx);
             border-collapse: collapse;
           }
           th,
           td {
-            font-weight: 500;
+            font-weight: 600;
             width: 17%;
-            border: 2px solid var(--bg-dark);
             text-align: center;
           }
           th,
           .hora {
-            background-color: #313135;
-            color: var(--bg-light);
+            background-color: var(--ui);
+            color: var(--tx);
+            font-size: 1.2rem;
             font-weight: 800;
-          }
-          .alt-horario {
-            background-color: #e9e9e9;
           }
         }
       }
@@ -358,16 +348,15 @@ body {
           height: 100%;
           border-radius: 10px;
           .materia,
-          .alt-materia,
+          .materia-ultimo,
+          .materia-primeiro,
           .rendimento {
             height: 10%;
-            background-color: var(--bg-light);
-            color: var(--bg-dark);
+            background-color: var(--ui-2);
+            color: var(--tx);
             display: flex;
             align-items: center;
             justify-content: center;
-            border-top: var(--text-dark) solid 1px;
-            border-bottom: var(--text-dark) solid 1px;
             h3 {
               margin-left: 6px;
               text-align: left;
@@ -375,6 +364,7 @@ body {
               font-size: 1.1rem;
               font-weight: 700;
               span {
+                color: var(--tx-2);
                 font-size: 1rem;
                 font-weight: 600;
               }
@@ -390,12 +380,15 @@ body {
               }
             }
           }
-          .alt-materia {
-            background-color: #e9e9e9;
+          .materia-primeiro {
+            border-radius: 15px 15px 0 0;
           }
           .rendimento {
+            background-color: var(--ui-2);
+            color: var(--tx);
+            border-radius: 0 0 15px 15px;
             height: 15%;
-            margin-top: 30px;
+            margin-top: 5px;
             h3 {
               font-size: 1.3rem;
             }

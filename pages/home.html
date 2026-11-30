@@ -115,10 +115,7 @@
               <div class="atividade-curso">
                 <h3>Atividade sobre filas e outras coisas la ta ligado</h3>
                 <h4>Até 30/10 as 21:59</h4>
-                <p>
-                  Aqui tenho que falar sobre os bagulhos fodasticos, muito texto
-                  affs veyer
-                </p>
+                <p>Aqui tenho que falar sobre os bagulhos fodasticos, muito texto affs veyer</p>
               </div>
               <div class="atividade-curso">
                 <h3>Titulo</h3>
@@ -141,21 +138,17 @@
               <tr>
                 <td class="hora">14h – 15h</td>
                 <td>SISTEMAS OPERACIONAIS</td>
-                <td class="alt-horario">
-                  TECNOLOGIA PARA FRONT-END COM LÓGICA IMPERATIVA
-                </td>
+                <td>TECNOLOGIA PARA FRONT-END COM LÓGICA IMPERATIVA</td>
                 <td>LINGUAGEM DE PROGRAMAÇÃO I</td>
-                <td class="alt-horario">ESTRUTURA DE DADOS</td>
+                <td>ESTRUTURA DE DADOS</td>
                 <td>BANCO DE DADOS</td>
               </tr>
               <tr>
                 <td class="hora">15h – 16h</td>
                 <td>FUNDAMENTOS DA PROGRAMAÇÃO</td>
-                <td class="alt-horario">
-                  TECNOLOGIA PARA FRONT-END COM LÓGICA IMPERATIVA
-                </td>
+                <td>TECNOLOGIA PARA FRONT-END COM LÓGICA IMPERATIVA</td>
                 <td>LINGUAGEM DE PROGRAMAÇÃO I</td>
-                <td class="alt-horario">ESTRUTURA DE DADOS</td>
+                <td>ESTRUTURA DE DADOS</td>
                 <td>BANCO DE DADOS</td>
               </tr>
             </table>
@@ -164,31 +157,48 @@
         <div class="container-direita-curso">
           <div class="materias-curso">
             <h2>Materias:</h2>
-            <div class="materia">
-              <h3>FUNDAMENTOS DA PROGRAMAÇÃO<br /><span id="Faltas_Fundamentos_da_Programação">Faltas: 9/15</span></h3>
+            <div class="materia-primeiro">
+              <h3>
+                FUNDAMENTOS DA PROGRAMAÇÃO<br /><span id="Faltas_Fundamentos_da_Programação"
+                  >Faltas: 9/15</span
+                >
+              </h3>
               <p>Nota: <span id="Nota_Fundamentos_da_Programação">10</span></p>
             </div>
-            <div class="alt-materia">
-              <h3>SISTEMAS OPERACIONAIS<br /><span id="Faltas_Sistemas_Operacionais">Faltas: 9/15</span></h3>
+            <div class="materia">
+              <h3>
+                SISTEMAS OPERACIONAIS<br /><span id="Faltas_Sistemas_Operacionais"
+                  >Faltas: 9/15</span
+                >
+              </h3>
               <p>Nota: <span id="Nota_Sistemas_Operacionais">6.76</span></p>
             </div>
             <div class="materia">
               <h3>
                 TECNOLOGIA PARA FRONT-END COM LÓGICA IMPERATIVA<br /><span
-                  id="Faltas_Tecnologia_Para_Front-END_Com_Logica_Imperativa">Faltas: 9/15</span
+                  id="Faltas_Tecnologia_Para_Front-END_Com_Logica_Imperativa"
+                  >Faltas: 9/15</span
                 >
               </h3>
-              <p>Nota: <span id="Nota_Tecnologia_Para_Front-END_Com_Logica_Imperativa">6.76</span></p>
+              <p>
+                Nota: <span id="Nota_Tecnologia_Para_Front-END_Com_Logica_Imperativa">6.76</span>
+              </p>
             </div>
-            <div class="alt-materia">
-              <h3>LINGUAGEM DE PROGRAMAÇÃO I<br /><span id="Faltas_Linguagem_de_Programação">Faltas: 9/15</span></h3>
+            <div class="materia">
+              <h3>
+                LINGUAGEM DE PROGRAMAÇÃO I<br /><span id="Faltas_Linguagem_de_Programação"
+                  >Faltas: 9/15</span
+                >
+              </h3>
               <p>Nota: <span id="Nota_Linguagem_de_Programação">6.76</span></p>
             </div>
             <div class="materia">
-              <h3>ESTRUTURA DE DADOS<br /><span id="Faltas_Estrutura_de_Dados">Faltas: 9/15</span></h3>
+              <h3>
+                ESTRUTURA DE DADOS<br /><span id="Faltas_Estrutura_de_Dados">Faltas: 9/15</span>
+              </h3>
               <p>Nota: <span id="Nota_Estrutura_de_Dados">6.76</span></p>
             </div>
-            <div class="alt-materia">
+            <div class="materia">
               <h3>BANCO DE DADOS<br /><span id="Faltas_Banco_de_Dados">Faltas: 9/15</span></h3>
               <p>Nota: <span id="Nota_Banco_de_Dados">6.76</span></p>
             </div>
@@ -207,15 +217,15 @@
       <h1>Noticias</h1>
     </section>
     <script>
-      const navItems = document.querySelectorAll(".nav-item");
-      const views = document.querySelectorAll(".principal");
+      const navItems = document.querySelectorAll('.nav-item');
+      const views = document.querySelectorAll('.principal');
       navItems.forEach((item) => {
-        item.addEventListener("click", () => {
+        item.addEventListener('click', () => {
           const target = item.dataset.section;
-          navItems.forEach((i) => i.classList.remove("active"));
-          item.classList.add("active");
-          views.forEach((v) => v.classList.remove("active"));
-          document.getElementById("view-" + target).classList.add("active");
+          navItems.forEach((i) => i.classList.remove('active'));
+          item.classList.add('active');
+          views.forEach((v) => v.classList.remove('active'));
+          document.getElementById('view-' + target).classList.add('active');
         });
       });
     </script>
