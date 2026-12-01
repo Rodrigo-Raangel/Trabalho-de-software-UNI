@@ -49,6 +49,16 @@ body {
       margin-top: 0;
       margin-bottom: 40px;
     }
+    .aviso,
+    #mensagemRecuperacao {
+      width: 80%;
+      font-size: 0.95rem;
+      margin: 0 0 12px;
+    }
+    #mensagemRecuperacao {
+      min-height: 1.2em;
+      color: var(--bl);
+    }
     #login {
       font-weight: bold;
       color: var(--tx);

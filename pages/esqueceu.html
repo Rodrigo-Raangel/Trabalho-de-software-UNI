@@ -9,12 +9,36 @@
   <body>
     <div class="form">
       <h1>Esqueceu a senha?</h1>
-      <p>Informe seu e-mail para alterar sua senha</p>
-      <form>
-        <input type="email" placeholder="Digite seu e-mail aqui" />
+      <p>Informe seu e-mail e escolha uma nova senha</p>
+      <form id="formRecuperacao">
+        <input
+          type="email"
+          id="emailRecuperacao"
+          placeholder="Digite seu e-mail aqui"
+          autocomplete="email"
+          required
+        />
+        <input
+          type="password"
+          id="novaSenha"
+          placeholder="Digite uma nova senha (mínimo 4 caracteres)"
+          minlength="4"
+          autocomplete="new-password"
+          required
+        />
+        <input
+          type="password"
+          id="confirmarSenha"
+          placeholder="Confirme a nova senha"
+          minlength="4"
+          autocomplete="new-password"
+          required
+        />
+        <p id="mensagemRecuperacao" role="status" aria-live="polite"></p>
         <a href="login.html" id="login">Voltar para o login</a>
-        <button type="submit">Entrar</button>
+        <button type="submit">Redefinir senha</button>
       </form>
     </div>
+    <script src="../js/esquece.js"></script>
   </body>
 </html>
